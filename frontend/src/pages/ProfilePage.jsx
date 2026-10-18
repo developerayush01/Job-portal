@@ -30,7 +30,7 @@ function ProfilePage() {
       </Link>
 
       <Link
-  to="/profile/password"
+  to="/my-profile/password"
   className="inline-block ml-3 border rounded px-4 py-2"
 >
   Change Password

@@ -21,7 +21,7 @@ const Job = sequelize.define('Job', {
     allowNull: false,
   },
   salary: {
-    type: DataTypes.STRING,
+    type: DataTypes.INTEGER,
     allowNull: true,
   },
   isNegotiable: {

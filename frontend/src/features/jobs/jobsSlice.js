@@ -42,14 +42,25 @@ const jobsSlice = createSlice({
       })
       .addCase(fetchActiveJobs.fulfilled, (state, action) => {
         state.loading = false;
-        state.list = action.payload;
+        const data = action.payload;
+        state.list = Array.isArray(data) ? data : data.jobs || data.rows || data.data || [];
       })
       .addCase(fetchActiveJobs.rejected, (state, action) => {
         state.loading = false;
         state.error = action.payload;
       })
+      .addCase(fetchJobById.pending, (state) => {
+        state.loading = true;
+        state.error = null;
+        state.selectedJob = null;
+      })
       .addCase(fetchJobById.fulfilled, (state, action) => {
-        state.selectedJob = action.payload;
+        state.loading = false;
+        state.selectedJob = action.payload.job || action.payload;
+      })
+      .addCase(fetchJobById.rejected, (state, action) => {
+        state.loading = false;
+        state.error = action.payload;
       });
   }
 });

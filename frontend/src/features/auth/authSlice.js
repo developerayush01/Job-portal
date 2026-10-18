@@ -114,6 +114,7 @@ const authSlice = createSlice({
       .addCase(registerUser.fulfilled, (state, action) => {
         state.loading = false;
         state.registrationMessage = action.payload.message;
+        state.notice = action.payload.message;
       })
       .addCase(registerUser.rejected, (state, action) => {
         state.loading = false;

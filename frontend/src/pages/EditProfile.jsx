@@ -35,7 +35,7 @@ function EditProfile() {
     const result = await dispatch(updateProfile(formData));
 
     if (updateProfile.fulfilled.match(result) && !result.payload.emailChanged) {
-      navigate('/profile');
+      navigate('/my-profile');
     }
   };
 
@@ -70,7 +70,7 @@ function EditProfile() {
           >
             {loading ? 'Saving...' : 'Save changes'}
           </button>
-          <Link to="/profile" className="text-sm text-gray-600">Cancel</Link>
+          <Link to="/my-profile" className="text-sm text-gray-600">Cancel</Link>
         </div>
       </form>
 

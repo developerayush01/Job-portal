@@ -8,6 +8,8 @@ import LoginPage from './pages/LoginPage';
 import HomePage from './pages/HomePage';
 import ProfilePage from './pages/ProfilePage';
 import EditProfile from './pages/EditProfile';
+import JobsPage from './pages/JobsPage';
+import JobDetailPage from './pages/JobDetailPage';
 import ChangePasswordPage from './pages/ChangePasswordPage';
 
 function App() {
@@ -41,6 +43,24 @@ function App() {
           </ProtectedRoute>
         }
       />
+
+      <Route
+  path="/jobs"
+  element={
+    <ProtectedRoute>
+      <JobsPage />
+    </ProtectedRoute>
+  }
+/>
+
+<Route
+  path="/jobs/:id"
+  element={
+    <ProtectedRoute>
+      <JobDetailPage />
+    </ProtectedRoute>
+  }
+/>
     </Routes>
   );
 }
