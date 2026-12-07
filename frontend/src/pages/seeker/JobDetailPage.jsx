@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { Link, useParams } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
-import { fetchJobById } from '../features/jobs/jobsSlice';
+import { fetchJobById } from '../../features/jobs/jobsSlice';
 
 function JobDetailPage() {
   const { id } = useParams();

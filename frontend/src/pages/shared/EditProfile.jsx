@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
-import { updateProfile, clearError } from '../features/auth/authSlice';
+import { updateProfile, clearError } from '../../features/auth/authSlice';
 
 function EditProfile() {
   const dispatch = useDispatch();

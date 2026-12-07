@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
-import { changePassword, clearError } from '../features/auth/authSlice';
+import { changePassword, clearError } from '../../features/auth/authSlice';
 
 function ChangePasswordPage() {
   const dispatch = useDispatch();

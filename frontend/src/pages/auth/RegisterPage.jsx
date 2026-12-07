@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
-import { registerUser, clearError } from '../features/auth/authSlice';
-import { ROLES } from '../constants/roles';
+import { registerUser, clearError } from '../../features/auth/authSlice';
+import { ROLES } from '../../constants/roles';
 
 function RegisterPage() {
   const dispatch = useDispatch();

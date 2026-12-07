@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
-import { deleteProfile } from '../features/auth/authSlice';
+import { deleteProfile } from '../../features/auth/authSlice';
 
 function ProfilePage() {
   const dispatch = useDispatch();

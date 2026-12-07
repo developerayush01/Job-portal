@@ -1,8 +1,8 @@
 import { useDispatch, useSelector } from 'react-redux';
 import { logoutUser } from '../features/auth/authSlice';
 import { ROLES } from '../constants/roles';
-import SeekerHome from './SeekerHome';
-import ProviderHome from './ProviderHome';
+import SeekerHome from './seeker/SeekerHome';
+import ProviderHome from './provider/ProviderHome';
 
 function HomePage() {
   const dispatch = useDispatch();
