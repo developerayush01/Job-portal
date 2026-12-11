@@ -11,6 +11,7 @@ import EditProfile from './pages/shared/EditProfile';
 import ChangePasswordPage from './pages/shared/ChangePasswordPage';
 import JobsPage from './pages/seeker/JobsPage';
 import JobDetailPage from './pages/seeker/JobDetailPage';
+import ApplyPage from './pages/seeker/ApplyPage';
 
 function App() {
   const dispatch = useDispatch();
@@ -24,13 +25,13 @@ function App() {
       <Route path="/" element={<Navigate to="/home" replace />} />
       <Route path="/register" element={<RegisterPage />} />
       <Route path="/login" element={<LoginPage />} />
-
       <Route path="/home" element={<ProtectedRoute><HomePage /></ProtectedRoute>} />
       <Route path="/my-profile" element={<ProtectedRoute><ProfilePage /></ProtectedRoute>} />
       <Route path="/my-profile/edit" element={<ProtectedRoute><EditProfile /></ProtectedRoute>} />
       <Route path="/my-profile/password" element={<ProtectedRoute><ChangePasswordPage /></ProtectedRoute>} />
       <Route path="/jobs" element={<ProtectedRoute><JobsPage /></ProtectedRoute>} />
       <Route path="/jobs/:id" element={<ProtectedRoute><JobDetailPage /></ProtectedRoute>} />
+      <Route path="/jobs/:id/apply" element={<ProtectedRoute><ApplyPage /></ProtectedRoute>}/>
     </Routes>
   );
 }
